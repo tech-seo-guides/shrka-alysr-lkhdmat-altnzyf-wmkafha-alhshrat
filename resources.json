@@ -1,0 +1,28 @@
+{
+  "topic": "شركة اليسر لخدمات التنظيف ومكافحة الحشرات",
+  "slug": "shrka-alysr-lkhdmat-altnzyf-wmkafha-alhshrat",
+  "topics": [
+    "content-strategy",
+    "uae",
+    "dubai",
+    "pest-control",
+    "cleaning-services",
+    "documentation"
+  ],
+  "sections": [
+    "شركة اليسر لخدمات التنظيف ومكافحة الحشرات",
+    "لماذا تختار خدماتنا؟",
+    "مميزاتنا التنافسية",
+    "جدول مقارنة: خدماتنا مقابل التنظيف التقليدي",
+    "خدماتنا المتكاملة",
+    "كيف تضمن الحصول على أفضل خدمة تنظيف؟",
+    "الأسئلة الشائعة (FAQ)",
+    "هل مواد مكافحة الحشرات آمنة على الأطفال والحيوانات الأليفة؟"
+  ],
+  "referenceUrl": "https://alyosr.ae/about-us/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
